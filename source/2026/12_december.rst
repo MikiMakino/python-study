@@ -21,6 +21,8 @@
    ``print()`` から始めて、リスト、条件分岐、繰り返し、関数へ進みます。
 
 
+.. _december-search-lab:
+
 エルフの探索工房
 ----------------
 
@@ -37,5 +39,7 @@
    探索の仕組みを体験するため、練習問題のルールを簡単にしています。
    `Kaggle の大会ページ <https://www.kaggle.com/competitions/santa-2026>`_ で実際の課題を確認できます。
 
+
+.. _december-discussion:
 
 .. include:: ../_static/2026-12/discussion.rst

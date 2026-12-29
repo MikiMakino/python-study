@@ -321,6 +321,8 @@ Books to Scrape では、1冊分の情報が ``<article class="product_pod">`` �
 :nekochan:`memo-nya` 1冊分は辞書、それが集まってリストになるニャ
 
 
+.. _august-pandas:
+
 9. pandasで集計する
 ~~~~~~~~~~~~~~~~~~~~
 
@@ -357,6 +359,8 @@ Books to Scrape では、1冊分の情報が ``<article class="product_pod">`` �
 7月に学んだ ``groupby`` などと同じように、
 pandasを使うと、まとめて計算する処理が短く書けます。
 
+
+.. _august-csv:
 
 10. CSVに保存する
 ~~~~~~~~~~~~~~~~~
@@ -500,6 +504,8 @@ DataFrameの内容をCSVファイルに書き出します。
    Pythonでは、途中で書き換えないファイル全体の設定値（定数）を大文字で書く慣習があります。
    一方、``fetch_books(url)`` の引数 ``url`` は関数の中だけで使う値なので、これまでどおり小文字のままです。
 
+
+.. _august-git:
 
 15. Gitで記録しよう
 ~~~~~~~~~~~~~~~~~~~~

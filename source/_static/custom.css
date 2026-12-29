@@ -360,6 +360,70 @@ a:hover,
   border-color: var(--fluent-brand-hover);
 }
 
+.rst-content .resource-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0 28px;
+}
+
+.rst-content a.resource-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 9px 14px;
+  color: var(--fluent-brand-pressed);
+  background: var(--fluent-surface);
+  border: 1px solid #8fc4ee;
+  border-radius: var(--fluent-radius-sm);
+  box-shadow: none;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.rst-content a.resource-button:hover {
+  color: var(--fluent-brand-pressed);
+  background: var(--fluent-brand-subtle);
+  border-color: var(--fluent-brand);
+}
+
+.rst-content a.resource-button--primary {
+  color: #ffffff;
+  background: var(--fluent-brand);
+  border-color: var(--fluent-brand);
+}
+
+.rst-content a.resource-button--primary:hover {
+  color: #ffffff;
+  background: var(--fluent-brand-hover);
+  border-color: var(--fluent-brand-hover);
+}
+
+.rst-content a.resource-button--download {
+  color: var(--fluent-success);
+  border-color: #8ac48a;
+}
+
+.rst-content a.resource-button--download:hover {
+  color: #0b5c0b;
+  background: #e9f6e9;
+  border-color: var(--fluent-success);
+}
+
+.rst-content a.resource-button--secondary {
+  color: var(--fluent-text-secondary);
+  border-color: var(--fluent-border-strong);
+}
+
+.rst-content a.resource-button svg {
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
 .rst-content .toctree-wrapper {
   margin-bottom: 24px;
 }
@@ -449,6 +513,17 @@ a:hover,
     grid-template-columns: 40px minmax(0, 1fr) 20px;
     gap: 10px;
     padding: 16px;
+  }
+
+  .rst-content .resource-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .rst-content a.resource-button {
+    justify-content: center;
+    width: 100%;
+    box-sizing: border-box;
   }
 
   .home-card-icon {
